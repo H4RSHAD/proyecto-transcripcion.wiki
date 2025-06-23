@@ -88,12 +88,12 @@ brew install postgresql
 ```
 
 
-*** Iniciar el servicio de PostgreSQL**
+*** Iniciar el servicio de PostgreSQL ***
 ```bash
 brew services start postgresql
 ```
 
-*** Verificar que PostgreSQL esté funcionando**
+*** Verificar que PostgreSQL esté funcionando ***
 ```bash
 psql --version
 ```
