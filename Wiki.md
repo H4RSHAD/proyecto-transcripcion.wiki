@@ -12,7 +12,7 @@ sudo apt install curl ca-certificates
 sudo install -d /usr/share/postgresql-common/pgdg
 ```
 ```bash
-`sudo curl -o /usr/share/postgresql-common/pgdg/apt.postgresql.org.asc --fail https://www.postgresql.org/media/keys/ACCC4CF8.asc`
+sudo curl -o /usr/share/postgresql-common/pgdg/apt.postgresql.org.asc --fail https://www.postgresql.org/media/keys/ACCC4CF8.asc
 ```
 
 ***
