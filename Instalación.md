@@ -51,6 +51,20 @@ postgres-# alter user postgres whit password 'contraseña';
 ```
 ***
 
+*Crear la base de datos para el proyecto*
+```bash
+postgres-# create database db_software;
+```
+*Migrar a la base de datos Postgres*
+```bash
+flask db init
+
+flask db migrate -m "Crea la tabla Usuarios"
+
+flask db upgrade
+```
+
+
 **2. Instalar virtualenv**
 
 *pip*
