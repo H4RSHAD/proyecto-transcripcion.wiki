@@ -102,3 +102,22 @@ psql --version
 
 
 2. 🐍 Instalación de Virtualenv para entornos Python
+
+*Instalar pip (si no lo tienes)*
+```bash
+sudo easy_install pip
+```
+
+*Instalar virtualenv*
+```bash
+pip install virtualenv
+```
+
+*Crear un entorno virtual*
+```bash
+virtualenv env
+```
+*Activar el entorno virtual*
+```bash
+source env/bin/activate
+```
