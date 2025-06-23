@@ -1,6 +1,6 @@
 
 # Instalar en Linux
-1. **Instalar postgresql**
+**1. **Instalar postgresql****
 
 La documentaciòn se encuentra en la pagina oficial de Postgres https://www.postgresql.org/download/linux/
 
@@ -49,7 +49,7 @@ postgres-# alter user postgres whit password 'contraseña';
 ```
 ***
 
-2. Instalar virtualenv
+**2. Instalar virtualenv**
 * pip
 ```bash
 Install pip first
@@ -77,7 +77,7 @@ pip install -r requirements.txt
 
 
 # Instalar en Windows
-1. **Instalar postgresql**
+**1. **Instalar postgresql****
 
 # Instalar en MAC
-1. **Instalar postgresql**
+**1. **Instalar postgresql****
