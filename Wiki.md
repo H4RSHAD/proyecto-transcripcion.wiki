@@ -27,6 +27,7 @@ sudo apt update
 ```
 
 * Install the latest version of PostgreSQL:
+
 Voy a instalar la 15
 
 ```bash
