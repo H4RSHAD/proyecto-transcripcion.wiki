@@ -48,6 +48,11 @@ postgres-# alter user postgres whit password 'contraseña';
 ```
 ***
 
+1. Instalar virtualenv
+```bash
+pip install virtualenv --break-system-packages
+```
+
 
 # Instalar en Windows
 1. **Instalar postgresql**
