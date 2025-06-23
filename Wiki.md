@@ -14,6 +14,13 @@ sudo install -d /usr/share/postgresql-common/pgdg
 ```bash
 sudo curl -o /usr/share/postgresql-common/pgdg/apt.postgresql.org.asc --fail https://www.postgresql.org/media/keys/ACCC4CF8.asc
 ```
+* Create the repository configuration file:
+```bash
+. /etc/os-release
+```
+```bash
+sudo sh -c "echo 'deb [signed-by=/usr/share/postgresql-common/pgdg/apt.postgresql.org.asc] https://apt.postgresql.org/pub/repos/apt $VERSION_CODENAME-pgdg main' > /etc/apt/sources.list.d/pgdg.list"
+```
 
 ***
 
