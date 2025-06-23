@@ -32,6 +32,18 @@ If you want a specific version, use 'postgresql-17' or similar instead of 'postg
 ```bash
 sudo apt-get -y install postgresql-15
 ```
+* Iniciar servidor de postgres:
+```bash
+sudo service postgresql start
+```
+* Ingresar a postgre
+sudo -u postgres psql
+
+* Cambiar contraseña:
+
+```bash
+postgres-# alter user postgres whit password 'contraseña'
+```
 ***
 
 
