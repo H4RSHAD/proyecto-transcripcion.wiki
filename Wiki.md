@@ -1,6 +1,7 @@
 
 # Instalar en Linux
-**Instalar postgresql**
+1. **Instalar postgresql**
+
 
 # Instalar en Windows
 
