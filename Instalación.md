@@ -4,7 +4,7 @@
 
 La documentaciòn se encuentra en la pagina oficial de Postgres https://www.postgresql.org/download/linux/
 
-* Import the repository signing key:
+*Import the repository signing key:*
 ```bash
 sudo apt install curl ca-certificates
 ```
@@ -14,7 +14,7 @@ sudo install -d /usr/share/postgresql-common/pgdg
 ```bash
 sudo curl -o /usr/share/postgresql-common/pgdg/apt.postgresql.org.asc --fail https://www.postgresql.org/media/keys/ACCC4CF8.asc
 ```
-* Create the repository configuration file:
+*Create the repository configuration file:*
 ```bash
 . /etc/os-release
 ```
@@ -26,23 +26,23 @@ sudo sh -c "echo 'deb [signed-by=/usr/share/postgresql-common/pgdg/apt.postgresq
 sudo apt update
 ```
 
-* Install the latest version of PostgreSQL:
+*Install the latest version of PostgreSQL:*
 
 Voy a instalar la 15
 
 ```bash
 sudo apt-get -y install postgresql-15
 ```
-* Iniciar servidor de postgres:
+*Iniciar servidor de postgres:*
 ```bash
 sudo service postgresql start
 ```
-* Ingresar a postgre
+*Ingresar a postgre*
 ```bash
 sudo -u postgres psql
 ```
 
-* Cambiar contraseña:
+*Cambiar contraseña:*
 
 ```bash
 postgres-# alter user postgres whit password 'contraseña';
@@ -50,24 +50,24 @@ postgres-# alter user postgres whit password 'contraseña';
 ***
 
 **2. Instalar virtualenv**
-* pip
+*pip*
 ```bash
 sudo apt-get install python3-pip
 ```
-* virtualenv
+*virtualenv*
 ```bash
 pip install virtualenv --break-system-packages
 ```
-* Crear entorno virtual
+*Crear entorno virtual*
 ```bash
 virtualenv venv 
 ```
-* Activar entorno virtual
+*Activar entorno virtual*
 ```bash
 source env/bin/activate
 ```
 
-* Instalar requerimientos "librerias"
+**Instalar requerimientos "librerias"**
 ```bash
 pip install -r requirements.txt
 ```
@@ -88,12 +88,12 @@ brew install postgresql
 ```
 
 
-*** Iniciar el servicio de PostgreSQL ***
+***Iniciar el servicio de PostgreSQL***
 ```bash
 brew services start postgresql
 ```
 
-*** Verificar que PostgreSQL esté funcionando ***
+***Verificar que PostgreSQL esté funcionando***
 ```bash
 psql --version
 ```
