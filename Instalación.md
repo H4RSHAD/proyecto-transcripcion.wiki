@@ -1,6 +1,6 @@
 
 # Instalar en Linux
-**1. **Instalar postgresql****
+**1. **🛠 Instalación de PostgreSQL****
 
 La documentaciòn se encuentra en la pagina oficial de Postgres https://www.postgresql.org/download/linux/
 
