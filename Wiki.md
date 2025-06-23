@@ -44,7 +44,7 @@ sudo -u postgres psql
 * Cambiar contraseña:
 
 ```bash
-postgres-# alter user postgres whit password 'contraseña'
+postgres-# alter user postgres whit password 'contraseña';
 ```
 ***
 
