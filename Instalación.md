@@ -27,56 +27,6 @@ pip install -r requirements.txt
 ```
 
 ***
-
-
-
-# Instalar en Windows
-**1. **Instalar postgresql****
-
-# Instalar en MAC
-**1. **🛠 Instalación de PostgreSQL****
-
-```bash
-brew update
-brew install postgresql
-```
-
-
-***Iniciar el servicio de PostgreSQL***
-```bash
-brew services start postgresql
-```
-
-***Verificar que PostgreSQL esté funcionando***
-```bash
-psql --version
-```
-
-
-
-2. 🐍 Instalación de Virtualenv para entornos Python
-
-*Instalar pip (si no lo tienes)*
-```bash
-sudo easy_install pip
-```
-
-*Instalar virtualenv*
-```bash
-pip install virtualenv
-```
-
-*Crear un entorno virtual*
-```bash
-virtualenv env
-```
-*Activar el entorno virtual*
-```bash
-source env/bin/activate
-```
-
-
-
 **2. **🛠 Instalación de PostgreSQL****
 
 La documentaciòn se encuentra en la pagina oficial de Postgres https://www.postgresql.org/download/linux/
@@ -140,3 +90,58 @@ flask db migrate -m "Crea la tabla Usuarios"
 
 flask db upgrade
 ```
+
+***
+
+
+
+
+
+
+# Instalar en Windows
+**1. **Instalar postgresql****
+
+# Instalar en MAC
+**1. **🛠 Instalación de PostgreSQL****
+
+```bash
+brew update
+brew install postgresql
+```
+
+
+***Iniciar el servicio de PostgreSQL***
+```bash
+brew services start postgresql
+```
+
+***Verificar que PostgreSQL esté funcionando***
+```bash
+psql --version
+```
+
+
+
+2. 🐍 Instalación de Virtualenv para entornos Python
+
+*Instalar pip (si no lo tienes)*
+```bash
+sudo easy_install pip
+```
+
+*Instalar virtualenv*
+```bash
+pip install virtualenv
+```
+
+*Crear un entorno virtual*
+```bash
+virtualenv env
+```
+*Activar el entorno virtual*
+```bash
+source env/bin/activate
+```
+
+
+
