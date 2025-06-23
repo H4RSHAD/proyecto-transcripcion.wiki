@@ -70,6 +70,11 @@ source env/bin/activate
 ```bash
 pip install -r requirements.txt
 ```
+
+***
+
+
+
 # Instalar en Windows
 1. **Instalar postgresql**
 
