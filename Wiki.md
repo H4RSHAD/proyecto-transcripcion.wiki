@@ -49,6 +49,10 @@ postgres-# alter user postgres whit password 'contraseña';
 ***
 
 1. Instalar virtualenv
+* pip
+```bash
+Install pip first
+```
 ```bash
 pip install virtualenv --break-system-packages
 ```
