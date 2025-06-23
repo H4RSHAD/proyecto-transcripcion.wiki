@@ -1,1 +1,1 @@
-Welcome to the proyecto-transcripcion wiki!
+[Instalación](Instalación)
