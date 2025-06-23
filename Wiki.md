@@ -37,7 +37,9 @@ sudo apt-get -y install postgresql-15
 sudo service postgresql start
 ```
 * Ingresar a postgre
+```bash
 sudo -u postgres psql
+```
 
 * Cambiar contraseña:
 
