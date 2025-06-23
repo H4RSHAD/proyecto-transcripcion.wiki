@@ -80,4 +80,9 @@ pip install -r requirements.txt
 **1. **Instalar postgresql****
 
 # Instalar en MAC
-**1. **Instalar postgresql****
+**1. **🛠 Instalación de PostgreSQL****
+
+```bash
+brew update
+brew install postgresql
+```
