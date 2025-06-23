@@ -3,7 +3,7 @@
 1. **Instalar postgresql**
 La documentaciòn se encuentra en la pagina oficial de Postgres https://www.postgresql.org/download/
 
-> ``Import the repository signing key:``
+* Import the repository signing key:
 ```bash
 sudo apt install curl ca-certificates
 ```
