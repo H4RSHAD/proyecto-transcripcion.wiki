@@ -48,16 +48,28 @@ postgres-# alter user postgres whit password 'contraseña';
 ```
 ***
 
-1. Instalar virtualenv
+2. Instalar virtualenv
 * pip
 ```bash
 Install pip first
 ```
+* virtualenv
 ```bash
 pip install virtualenv --break-system-packages
 ```
+* Crear entorno virtual
+```bash
+virtualenv venv 
+```
+* Activar entorno virtual
+```bash
+source env/bin/activate
+```
 
-
+* Instalar requerimientos "librerias"
+```bash
+pip install -r requirements.txt
+```
 # Instalar en Windows
 1. **Instalar postgresql**
 
