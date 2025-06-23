@@ -52,7 +52,7 @@ postgres-# alter user postgres whit password 'contraseña';
 **2. Instalar virtualenv**
 * pip
 ```bash
-Install pip first
+sudo apt-get install python3-pip
 ```
 * virtualenv
 ```bash
