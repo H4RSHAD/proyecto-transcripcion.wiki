@@ -23,7 +23,7 @@ sudo sh -c "echo 'deb [signed-by=/usr/share/postgresql-common/pgdg/apt.postgresq
 ```
 * Update the package lists:
 ```bash
-sudo apt update
+sudo apt-get update
 ```
 
 *Install the latest version of PostgreSQL:*
