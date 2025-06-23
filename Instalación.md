@@ -86,3 +86,18 @@ pip install -r requirements.txt
 brew update
 brew install postgresql
 ```
+
+
+*** Iniciar el servicio de PostgreSQL**
+```bash
+brew services start postgresql
+```
+
+*** Verificar que PostgreSQL esté funcionando**
+```bash
+psql --version
+```
+
+
+
+2. 🐍 Instalación de Virtualenv para entornos Python
